@@ -1,0 +1,66 @@
+{
+ "adopted values": {
+  "WM": 1.61,
+  "HAZ1": 2.03,
+  "HAZ2": 1.86,
+  "HAZ3": 1.62,
+  "HAZ4": 1.37,
+  "PM": 1.0
+ },
+ "HAZ1 grain size 37 um (Kim et al., 2011)": {
+  "WM": 1.6,
+  "HAZ1": 1.88,
+  "HAZ2": 1.85,
+  "HAZ3": 1.61,
+  "HAZ4": 1.36,
+  "PM": 1.0
+ },
+ "HAZ1 grain size 75 um (Bai et al., 2024)": {
+  "WM": 1.62,
+  "HAZ1": 2.08,
+  "HAZ2": 1.87,
+  "HAZ3": 1.63,
+  "HAZ4": 1.37,
+  "PM": 1.0
+ },
+ "HAZ4 grain size 8 um (Kim et al., 2011)": {
+  "WM": 1.55,
+  "HAZ1": 1.91,
+  "HAZ2": 1.77,
+  "HAZ3": 1.56,
+  "HAZ4": 0.89,
+  "PM": 1.0
+ },
+ "PM grain size 13 um (Cheng et al., 2015)": {
+  "WM": 1.35,
+  "HAZ1": 1.71,
+  "HAZ2": 1.57,
+  "HAZ3": 1.36,
+  "HAZ4": 1.14,
+  "PM": 1.0
+ },
+ "WM high-angle fraction 0.241 (Li et al., 2023)": {
+  "WM": 1.83,
+  "HAZ1": 2.06,
+  "HAZ2": 1.89,
+  "HAZ3": 1.64,
+  "HAZ4": 1.38,
+  "PM": 1.0
+ },
+ "WM high-angle fraction 0.463 (Li et al., 2023)": {
+  "WM": 1.57,
+  "HAZ1": 2.02,
+  "HAZ2": 1.86,
+  "HAZ3": 1.62,
+  "HAZ4": 1.37,
+  "PM": 1.0
+ },
+ "HAZ high-angle fraction 0.77 (from Bai et al., 2024)": {
+  "WM": 1.54,
+  "HAZ1": 1.72,
+  "HAZ2": 1.55,
+  "HAZ3": 1.36,
+  "HAZ4": 1.15,
+  "PM": 1.0
+ }
+}

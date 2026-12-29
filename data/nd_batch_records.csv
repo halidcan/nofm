@@ -1,0 +1,21 @@
+stress_range_MPa,cycles,grade,in_Lone_2023,used
+131.71,93601,R4,yes,yes
+131.71,96608,R4,yes,yes
+131.71,99711,R4,no,no
+131.70,110792,R4,yes,yes
+131.69,117403,R4,no,no
+131.68,136786,R4,yes,yes
+80.04,202764,R3 or R4,yes,no
+80.05,293452,R3 or R4,no,no
+80.52,309551,R3 or R4,yes,no
+80.25,317814,R3 or R4,no,no
+80.24,336779,R3 or R4,yes,no
+80.24,349433,R3 or R4,yes,no
+80.24,380169,R3 or R4,yes,no
+80.23,392380,R3 or R4,no,no
+80.23,407123,R3 or R4,no,no
+80.23,435987,R3 or R4,no,no
+53.39,965327,R4,yes,yes
+53.40,1079942,R4,no,no
+53.40,1152905,R4,no,no
+53.44,1203318,R4,no,no

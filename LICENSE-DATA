@@ -1,0 +1,17 @@
+Data licence
+
+The data in this repository (the folders data, results and raw_fields) are
+licensed under the Creative Commons Attribution 4.0 International licence
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+The following parts come from other sources and keep their own terms, as
+named in README.md:
+
+- data/sif_coefficients: Aursand (2020), Mendeley Data,
+  doi:10.17632/xx3zzj8xb2.1, CC BY 4.0.
+- data/neutron_diffraction_114mm.csv: values from Zarandi and Skallerud (2020).
+- data/full_scale_tests.csv and data/nd_batch_records.csv: test records from
+  the published sources given in README.md.
+
+The code (the folders nofm, scripts and abaqus, and run_all.py) is licensed
+under the MIT licence in the file LICENSE.

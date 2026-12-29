@@ -1,0 +1,17 @@
+Data for: Mode I stress intensity factors for semi-elliptical fatigue cracks
+in curved round bars.
+
+1. Finite element analysis results [FEA_results.txt].
+Computed geometry correction factor values for each parameter combination and
+elementary stress distribution.
+
+2. Coefficients for semi-analytical SIF solutions.
+    - Computed best-fit coefficients for polynomial approximation of SIF at
+      any point on a crack front [polynomial_coefficients_full.txt].
+    - Computed best-fit coefficients for polynomial approximation of SIF at
+      crack front center position (xi = x/x_e = 0.0) and at crack front edge
+      position (xi = x/x_e = 0.9) [polynomial_coefficients_center.txt, and
+      polynomial_coefficients_edge.txt].
+
+Datasets are provided as plain .txt files as well as formatted .xlsx files.
+Column titles are included within each individual file.

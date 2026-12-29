@@ -1,0 +1,15 @@
+{
+ "training_samples": 300800,
+ "validation_samples": 75200,
+ "mse_standardised": 0.01485415082424879,
+ "rmse_growth_rate": 0.06053196129836413,
+ "rmse_energy": 0.03850591776932866,
+ "left_out_cases": 16,
+ "left_out_rmse": 0.061927926810994356,
+ "slope_mean": 0.016488382289643836,
+ "slope_max": 0.059728371027965466,
+ "griffith_mean": 0.02031218529673277,
+ "rate_rmse": 0.014139370418717944,
+ "life_rms": 0.00920348340622567,
+ "life_max": 0.023675053081353068
+}

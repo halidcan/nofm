@@ -1,0 +1,22 @@
+{
+ "null": {
+  "combinations": 240,
+  "steps": 22700,
+  "steps_without_decrease": 0,
+  "smallest_slope": 1.4007478334662655,
+  "stress_range_MPa": [
+   40.0,
+   160.0
+  ]
+ },
+ "gbld": {
+  "combinations": 240,
+  "steps": 22700,
+  "steps_without_decrease": 0,
+  "smallest_slope": 1.3622446025935853,
+  "stress_range_MPa": [
+   40.0,
+   160.0
+  ]
+ }
+}

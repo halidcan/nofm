@@ -1,0 +1,4 @@
+network,MSE,RMSE_growth_rate,RMSE_energy,path_error
+null,0.0150,0.059,0.034,0.014
+gbld,0.0139,0.059,0.033,0.015
+gbld_no_physics,0.0141,0.060,0.033,0.016

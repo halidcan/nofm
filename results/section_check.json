@@ -1,0 +1,74 @@
+{
+ "life_ratio_reference_cases": [
+  0.999971721998017,
+  1.016852424493906
+ ],
+ "life_ratio_test_conditions": [
+  0.9008934475357739,
+  1.016835879368207
+ ],
+ "tests_all_coefficients": {
+  "bias": -0.625361545803709,
+  "rmse": 0.6503268421250775,
+  "sd": 0.18161873526043104,
+  "tests": 29
+ },
+ "tests_with_uncertain_grade": {
+  "bias": -0.6245766648818242,
+  "rmse": 0.6491110972766893,
+  "sd": 0.17943286192356958,
+  "tests": 34
+ },
+ "critical_plane": {
+  "WM": {
+   "angle_to_bar_axis_deg": 2.0,
+   "life_critical_plane": 912973.1921194674,
+   "life_axial_plane": 924628.4525973863
+  },
+  "HAZ1": {
+   "angle_to_bar_axis_deg": 7.5,
+   "life_critical_plane": 15968484.936232429,
+   "life_axial_plane": 19966492.067949753
+  },
+  "HAZ2": {
+   "angle_to_bar_axis_deg": 14.5,
+   "life_critical_plane": 13471354.700630246,
+   "life_axial_plane": 31723926.73282859
+  },
+  "HAZ3": {
+   "angle_to_bar_axis_deg": 22.0,
+   "life_critical_plane": 16765293.733235955,
+   "life_axial_plane": 131591872.94029135
+  },
+  "HAZ4": {
+   "angle_to_bar_axis_deg": 30.000000000000007,
+   "life_critical_plane": 45771686.42260624,
+   "life_axial_plane": 2333481221.1666594
+  },
+  "TZ1": {
+   "angle_to_bar_axis_deg": 38.0,
+   "life_critical_plane": 686453632.4197338,
+   "life_axial_plane": 700505500372.7361
+  },
+  "TZ2": {
+   "angle_to_bar_axis_deg": 12.0,
+   "life_critical_plane": 2809809366.779527,
+   "life_axial_plane": 4907652107.320486
+  },
+  "TZ3": {
+   "angle_to_bar_axis_deg": 8.0,
+   "life_critical_plane": 4810059027.191574,
+   "life_axial_plane": 6146878641.413789
+  },
+  "TZ4": {
+   "angle_to_bar_axis_deg": 5.5,
+   "life_critical_plane": 6673724400.245913,
+   "life_axial_plane": 7564581463.976789
+  },
+  "PM": {
+   "angle_to_bar_axis_deg": 5.0,
+   "life_critical_plane": 9022086963.469305,
+   "life_axial_plane": 10029751584.75625
+  }
+ }
+}

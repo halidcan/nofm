@@ -1,0 +1,6 @@
+location,depth_mm,stress_MPa,uncertainty_MPa
+crown_outer_face,3,-468,11.4
+crown_outer_face,4,-525.6,11
+weld_outer_face,3,-607.3,22
+weld_inner_face,3,-379,8.8
+weld_inner_face,4,-465.5,8.6

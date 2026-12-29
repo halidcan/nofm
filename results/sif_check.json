@@ -1,0 +1,46 @@
+{
+ "whole_front": {
+  "values": 8120,
+  "max_error_percent": 2.7899755401286974,
+  "lowest_R2": 0.9999139620276274
+ },
+ "deepest_point": {
+  "values": 938,
+  "max_error_percent": 0.6914909570129524,
+  "lowest_R2": 0.9999705977463144
+ },
+ "deepest_point_a_c_0.8": {
+  "values": 63,
+  "max_error_percent": 0.5026648010133083,
+  "lowest_R2": 0.9980093223099611
+ },
+ "depths_a_c_0.8": [
+  0.03,
+  0.06,
+  0.1,
+  0.15,
+  0.2,
+  0.25,
+  0.3,
+  0.4,
+  0.49
+ ],
+ "plate": {
+  "0.4": -0.775246794407336,
+  "0.6": -0.7743790333350931,
+  "0.8": -1.158818991847177,
+  "1": 0.11135023224213558
+ },
+ "example_xi_0": {
+  "K_max_model": 14.519290206907357,
+  "K_max_simplified": 10.862804919435945,
+  "difference_K_max_percent": 33.66059976764524,
+  "difference_dK_percent": 1.5180335414099244
+ },
+ "example_xi_0.9": {
+  "K_max_model": 14.415439637116268,
+  "K_max_simplified": 8.63478286807765,
+  "difference_K_max_percent": 66.94617406546968,
+  "difference_dK_percent": 0.820535967158198
+ }
+}
